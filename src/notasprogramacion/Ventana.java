@@ -9,7 +9,7 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * @author Leo
+ * @author Alvaro
  */
 public class Ventana extends javax.swing.JFrame {
     
@@ -66,69 +66,62 @@ public class Ventana extends javax.swing.JFrame {
         jPanel1.setBackground(new java.awt.Color(0, 0, 0));
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
-        jLabel1.setText("Leo Calvo Veras");
+        jLabel1.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel1.setText("Álvaro Buisán");
 
         jPanel2.setBackground(new java.awt.Color(255, 255, 255));
         jPanel2.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Boletin", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Segoe UI", 1, 18))); // NOI18N
         jPanel2.setOpaque(false);
 
         jLabel2.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel2.setForeground(new java.awt.Color(255, 255, 255));
         jLabel2.setText("Nombre");
 
-        campoApellidos.setBackground(new java.awt.Color(255, 255, 255));
-
-        campoNombre.setBackground(new java.awt.Color(255, 255, 255));
         campoNombre.addActionListener(this::campoNombreActionPerformed);
 
         jLabel3.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel3.setForeground(new java.awt.Color(255, 255, 255));
         jLabel3.setText("Apellidos");
 
         jLabel4.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel4.setForeground(new java.awt.Color(255, 255, 255));
         jLabel4.setText("Java");
 
         jLabel5.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel5.setForeground(new java.awt.Color(255, 255, 255));
         jLabel5.setText("Csharp");
 
         jLabel6.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel6.setForeground(new java.awt.Color(255, 255, 255));
         jLabel6.setText("Tareas");
 
         jLabel7.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel7.setForeground(new java.awt.Color(255, 255, 255));
         jLabel7.setText("Aptitudes");
 
         jLabel8.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel8.setForeground(new java.awt.Color(255, 255, 255));
         jLabel8.setText("PO");
-
-        campoTareasCsharp.setBackground(new java.awt.Color(255, 255, 255));
-
-        campoTareasJava.setBackground(new java.awt.Color(255, 255, 255));
-
-        campoPoJava.setBackground(new java.awt.Color(255, 255, 255));
-
-        campoPoCsharp.setBackground(new java.awt.Color(255, 255, 255));
-
-        campoAptitudesJava.setBackground(new java.awt.Color(255, 255, 255));
-
-        campoAptitudesCsharp.setBackground(new java.awt.Color(255, 255, 255));
 
         campoGlobalJava.setEditable(false);
         campoGlobalJava.setBackground(new java.awt.Color(255, 0, 0));
         campoGlobalJava.addActionListener(this::campoGlobalJavaActionPerformed);
 
         jLabel9.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel9.setForeground(new java.awt.Color(255, 255, 255));
         jLabel9.setText("Global");
 
         campoGlobalCsharp.setEditable(false);
         campoGlobalCsharp.setBackground(new java.awt.Color(255, 0, 0));
 
         jLabel10.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel10.setForeground(new java.awt.Color(255, 255, 255));
         jLabel10.setText("NOTA TOTAL PROGRAMACION");
 
         campoNotaTotalProgramacion.setEditable(false);
-        campoNotaTotalProgramacion.setBackground(new java.awt.Color(255, 0, 0));
+        campoNotaTotalProgramacion.setBackground(new java.awt.Color(255, 255, 255));
 
-        campoRegistrar.setBackground(new java.awt.Color(255, 255, 255));
         campoRegistrar.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        campoRegistrar.setForeground(new java.awt.Color(0, 0, 0));
         campoRegistrar.setText("Registrar");
         campoRegistrar.addActionListener(this::campoRegistrarActionPerformed);
 
@@ -242,9 +235,7 @@ public class Ventana extends javax.swing.JFrame {
         jLabel11.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         jLabel11.setText("Boletines registrados");
 
-        campoVerTodos.setBackground(new java.awt.Color(255, 255, 255));
         campoVerTodos.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        campoVerTodos.setForeground(new java.awt.Color(0, 0, 0));
         campoVerTodos.setText("Ver todos");
         campoVerTodos.addActionListener(this::campoVerTodosActionPerformed);
 

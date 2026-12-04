@@ -6,7 +6,7 @@ package notasprogramacion;
 
 /**
  *
- * @author Leo
+ * @author Álvaro
  */
 public class NotasProgramacion {
 
